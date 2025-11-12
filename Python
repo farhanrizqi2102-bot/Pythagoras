@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page Sederhana</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #333;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero section */
+    .hero {
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: #fff;
+      color: #333;
+      padding: 0.7rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #f0f0f0;
+    }
+
+    /* Fitur */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 3rem 2rem;
+      background: #f9f9f9;
+    }
+
+    .feature {
+      background: white;
+      padding: 1.5rem;
+      margin: 1rem;
+      flex: 1 1 250px;
+      max-width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .feature h3 {
+      margin-top: 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Logo</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Tentang</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Selamat Datang di Website Kami</h2>
+    <p>Menyediakan solusi terbaik untuk bisnis dan kebutuhan Anda.</p>
+    <a href="#" class="btn">Mulai Sekarang</a>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Fitur 1</h3>
+      <p>Deskripsi singkat fitur pertama yang membuat produk ini istimewa.</p>
+    </div>
+    <div class="feature">
+      <h3>Fitur 2</h3>
+      <p>Deskripsi singkat fitur kedua yang membantu memudahkan pekerjaan Anda.</p>
+    </div>
+    <div class="feature">
+      <h3>Fitur 3</h3>
+      <p>Deskripsi singkat fitur ketiga yang mendukung kebutuhan bisnis Anda.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Perusahaan Anda. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</html>
